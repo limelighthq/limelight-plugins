@@ -1,0 +1,9 @@
+{
+  "name": "limelight-ivy-skills",
+  "version": "1.0.0",
+  "description": "Six Ivy workflow skills for the Limelight platform — creator discovery, outreach, reply handling, and campaign reporting over the Limelight MCP.",
+  "author": {
+    "name": "Limelight"
+  },
+  "homepage": "https://agents.limelighthq.com"
+}

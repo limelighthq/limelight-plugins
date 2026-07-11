@@ -1,0 +1,13 @@
+{
+  "name": "limelight-plugins",
+  "owner": {
+    "name": "Limelight"
+  },
+  "plugins": [
+    {
+      "name": "limelight-ivy-skills",
+      "source": "./plugins/limelight-ivy-skills",
+      "description": "Six Ivy workflow skills for the Limelight platform — creator discovery, outreach, reply handling, and campaign reporting over the Limelight MCP."
+    }
+  ]
+}
